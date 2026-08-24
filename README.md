@@ -1,5 +1,14 @@
 # The Scribble Thing agent skill
 
+<p align="center">
+  <a href="https://scribble.boringstuff.club">
+    <img src="assets/the-scribble-thing-agent-skill-banner.png" alt="The Scribble Thing turns one static image into a drawn video with AI agents" width="100%">
+  </a>
+</p>
+
+[![Install with skills.sh](https://skills.sh/b/Boring-Stuff-Club/the-scribble-thing-skill)](https://www.skills.sh/boring-stuff-club/the-scribble-thing-skill/the-scribble-thing)
+[![License: MIT](https://img.shields.io/badge/License-MIT-f4511e.svg)](LICENSE)
+
 Turn a PNG or JPEG line-art illustration into a hand-drawn scribe animation
 using [The Scribble Thing](https://scribble.boringstuff.club).
 
@@ -8,6 +17,9 @@ unlock, and delete animations through the public MCP server. Drawing-order
 instructions are optional, and users can choose whether the animation includes
 a drawing hand.
 
+No account is needed. A watermarked preview is free, and removing the watermark
+is optional.
+
 ## Install
 
 Install with the open Agent Skills CLI:
@@ -15,6 +27,13 @@ Install with the open Agent Skills CLI:
 ```sh
 npx skills add Boring-Stuff-Club/the-scribble-thing-skill --skill the-scribble-thing
 ```
+
+Then ask your agent something like:
+
+> Turn this line-art image into a scribble animation. Draw the title first,
+> reveal the illustration from left to right, and show the drawing hand.
+
+Prefer a browser? [Create an animation on The Scribble Thing](https://scribble.boringstuff.club/#create).
 
 The canonical hosted skill and MCP endpoint are also available directly:
 
