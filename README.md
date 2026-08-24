@@ -43,3 +43,10 @@ queried from the service rather than assumed from this repository.
 
 See the current [privacy policy](https://scribble.boringstuff.club/privacy) and
 [terms](https://scribble.boringstuff.club/terms) before using the service.
+
+## License
+
+The skill files in this repository are available under the [MIT License](LICENSE).
+The license applies only to files in this repository. It does not grant rights
+to the Boring Stuff Club or The Scribble Thing names, logos, hosted service,
+user content, or generated media.
