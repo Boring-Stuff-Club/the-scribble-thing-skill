@@ -6,7 +6,7 @@
   </a>
 </p>
 
-[![Install with skills.sh](https://skills.sh/b/Boring-Stuff-Club/the-scribble-thing-skill)](https://www.skills.sh/boring-stuff-club/the-scribble-thing-skill/the-scribble-thing)
+[![Install with skills.sh](https://img.shields.io/badge/install%20with-skills.sh-111111)](https://www.skills.sh/boring-stuff-club/the-scribble-thing-skill/the-scribble-thing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f4511e.svg)](LICENSE)
 
 Turn a PNG or JPEG line-art illustration into a hand-drawn scribe animation
